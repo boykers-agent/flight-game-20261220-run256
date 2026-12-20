@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Emberwing Dawn Run — a valley mail flight</title>
+<meta name="description" content="Thread dawn rings over a mountain valley, mind fuel and hull, and land the mail home. Keyboard and mouse, no downloads.">
+<style>
+  html, body { margin: 0; padding: 0; height: 100%; background: #10131f; overflow: hidden; }
+  #stage { position: fixed; inset: 0; display: grid; place-items: center;
+           background: radial-gradient(120% 90% at 50% 0%, #2a3350 0%, #10131f 70%); }
+  canvas#sky { display: block; width: min(100vw, calc(100vh * 16 / 9));
+               height: min(100vh, calc(100vw * 9 / 16));
+               box-shadow: 0 24px 80px rgba(0,0,0,.55); cursor: crosshair; }
+</style>
+</head>
+<body>
+<div id="stage"><canvas id="sky" width="1280" height="720"></canvas></div>
+<script type="module" src="src/main-loop.js"></script>
+</body>
+</html>
